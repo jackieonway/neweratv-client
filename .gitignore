@@ -1,0 +1,13 @@
+/dist/
+/incoming/
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+*.pfx
+.env*
+*.apk
+*.ipa
+*.zip
+*.tar.gz
